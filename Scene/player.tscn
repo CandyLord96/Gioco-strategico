@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bwvnv2dw1n0p6"]
+
+[ext_resource type="Script" uid="uid://wyjg6d8ui4gt" path="res://Scene/player.gd" id="1_y8w33"]
+[ext_resource type="Texture2D" uid="uid://dnpqr2yma6aj" path="res://Leper.jpg" id="2_xa75v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y6hfo"]
+radius = 4600.0005
+
+[node name="Player" type="CharacterBody2D" unique_id=1594539162]
+script = ExtResource("1_y8w33")
+
+[node name="Leper" type="Sprite2D" parent="." unique_id=823538463]
+scale = Vector2(0.367, 0.36700004)
+texture = ExtResource("2_xa75v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=416364157]
+position = Vector2(0, 1.1920929e-07)
+scale = Vector2(0.02, 0.020000001)
+shape = SubResource("CircleShape2D_y6hfo")
