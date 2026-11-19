@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b5pkghn6kepht"]
+
+[ext_resource type="Script" uid="uid://drn0at1t7xki3" path="res://Script/player_3.gd" id="1_4qod4"]
+[ext_resource type="Texture2D" uid="uid://ds4nck4brt2dt" path="res://Placeholder/Icona furry.jpg" id="1_ucbne"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y6hfo"]
+radius = 94.04786
+
+[node name="player_3" type="CharacterBody2D" unique_id=392595591]
+script = ExtResource("1_4qod4")
+
+[node name="IconaFurry" type="Sprite2D" parent="." unique_id=1019133581]
+scale = Vector2(0.06357942, 0.06357942)
+texture = ExtResource("1_ucbne")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1719642008]
+shape = SubResource("CircleShape2D_y6hfo")
