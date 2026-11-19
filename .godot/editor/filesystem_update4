@@ -1,3 +1,6 @@
 res://Scene/player.tscn
 res://Scene/player.gd
 res://main.tscn
+res://Scene/player_2.tscn
+res://Script/player.gd
+res://Script/player_2.gd

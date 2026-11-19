@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bwvnv2dw1n0p6"]
 
-[ext_resource type="Script" uid="uid://wyjg6d8ui4gt" path="res://Scene/player.gd" id="1_y8w33"]
+[ext_resource type="Script" uid="uid://do8v85uwv6ar" path="res://Script/player.gd" id="1_y8w33"]
 [ext_resource type="Texture2D" uid="uid://dnpqr2yma6aj" path="res://Leper.jpg" id="2_xa75v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y6hfo"]

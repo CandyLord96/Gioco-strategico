@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Gioco strategico"
-run/main_scene="uid://bwvnv2dw1n0p6"
+run/main_scene="uid://702dn5y00cm3"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

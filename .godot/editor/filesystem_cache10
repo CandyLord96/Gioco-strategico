@@ -1,13 +1,15 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795080441
+::res://::1795083179
 icon.svg::CompressedTexture2D::1836041494844503660::1795016115::1795016122::1::::<><><>0<>0<>1bbfa40ccb1814741c99324a79543fc3<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 Leper.jpg::CompressedTexture2D::238343705024043269::1795080441::1795080441::1::::<><><>0<>0<>ebc0c0bd99550340f226bda7c1a4de10<>res://.godot/imported/Leper.jpg-f59ce6eac7198b57b90b53a1f11f9e79.ctex::
-main.tscn::PackedScene::2299297886727468180::1795016496::0::1::::<><><>0<>0<><>::uid://1fnlnptfwgm3::::res://icon.svg
+main.tscn::PackedScene::2299297886727468180::1795083179::0::1::::<><><>0<>0<><>::uid://bwvnv2dw1n0p6::::res://Scene/player.tscn
 ::res://Music/::1795080245
-::res://Placeholder/::1795080428
+::res://Placeholder/::1795092874
 Leper.jpg::CompressedTexture2D::6679287012897829657::1592840565::1795080428::1::::<><><>0<>0<>92d125f3a2650bd37cc65301f5839cbf<>res://.godot/imported/Leper.jpg-4e4da10f2be5f9ed177a19e4b0c8296e.ctex::
-::res://Scene/::1795080360
-player.tscn::PackedScene::3974755422942767241::1795080360::0::1::::<><><>0<>0<><>::
+Vanessa Incazzata 2.jpg::CompressedTexture2D::8483004384886557806::1568938386::1795092876::1::::<><><>0<>0<>f8775f2da37e037900a736c701b650a4<>res://.godot/imported/Vanessa Incazzata 2.jpg-840d6bd4725e46ca75098497703aeaed.ctex::
+::res://Scene/::1795083314
+player.tscn::PackedScene::3974755422942767241::1795083314::0::1::::<><><>0<>0<><>::uid://wyjg6d8ui4gt::::res://Scene/player.gd<>uid://dnpqr2yma6aj::::res://Leper.jpg
+player.gd::GDScript::1594258428217186227::1795083149::0::1::::<>CharacterBody2D<><>0<>0<><>::
 ::res://Script/::1795080214
 ::res://Sound/::1795080238
 ::res://Sprites/::1795080222
