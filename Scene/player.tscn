@@ -4,13 +4,13 @@
 [ext_resource type="Texture2D" uid="uid://dnpqr2yma6aj" path="res://Leper.jpg" id="2_xa75v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y6hfo"]
-radius = 4600.0005
+radius = 1850.0001
 
 [node name="Player" type="CharacterBody2D" unique_id=1594539162]
 script = ExtResource("1_y8w33")
 
 [node name="Leper" type="Sprite2D" parent="." unique_id=823538463]
-scale = Vector2(0.367, 0.36700004)
+scale = Vector2(0.148, 0.14800002)
 texture = ExtResource("2_xa75v")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=416364157]
